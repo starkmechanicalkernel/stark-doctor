@@ -1,5 +1,13 @@
 # Stark Doctor
 
+> **Stark Doctor is now part of [Stark OBD](https://github.com/starkmechanicalkernel/stark-obd).**
+> The same health check runs with `stark-obd check` (or `stark-obd doctor`), and as the Health tab in its live dashboard. It now covers Windows too.
+> This repository is archived and no longer updated. Install Stark OBD instead:
+>
+> ```sh
+> curl -fsSL https://raw.githubusercontent.com/starkmechanicalkernel/stark-obd/main/install.sh | sh
+> ```
+
 **One command that checks a computer and explains what to fix — in plain English.**
 
 ```
